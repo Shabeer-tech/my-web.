@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        body {
+            background: none;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 7px;
+        }
+
+        .container {
+            background: white;
+            width: 350px;
+            padding: 30px;
+            border-radius: 5px 7px;
+            border-radius: 12px;
+            box-shadow: 0 8px rgba(0.5, 0.23, 0, 0.15);
+            text-align: center;
+
+
+
+
+        }
+
+        input[type="submit"] {
+            width: 100px;
+            height: 30px;
+
+            background-color: rgb(77, 143, 229);
+            border: 5px 9px;
+            border-radius: 5px 9px;
+            font-size: 20px;
+            cursor: pointer;
+
+            box-shadow: #555;
+            transition: 0.3s;
+
+        }
+
+        input[type="submit"].hover {
+            background: #b0b6ced4;
+
+        }
+
+
+        a {
+            color: blue;
+            font-size: 20px;
+        }
+
+        .home-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<a href="index.html" class="home-link">home page</a></p>
+<div class="container">
+
+    <form>
+        <label> Enter usrename:</label>
+        <input type="text" placeholder="enter username" required><br><br>
+        <label>Enter gmail:</label>
+        <input type="gmail" placeholder="enter gmail" required><br><br>
+        <label>Enter password:</label>
+        <input type="password" placeholder="password" required><br><br>
+        <label>Confirm password:</label>
+        <input type="password" placeholder="confirm password" required><br><br>
+        <input type="checkbox">
+        <lable form>Remember me</lable><br><br>
+    </form>
+
+    <label>Gender :
+        <input type="radio" id="male" name="Gender" value="male">
+        <label for="male">male</label>
+        <input type="radio" id="female" name="Gender" value="femafele">
+        <label for="female">female</label> <br><br>
+    </label>
+    <lable>
+        <select role>
+            <option value>select role</option>
+            <option value="admin">admin</option>
+            <option value="admin">user</option>
+        </select>
+        <br><br>
+    </lable>
+    <lable>
+        <input type="submit" value="signup"> <br><br>
+
+
+    </lable>
+    <p>have account? <a href="register.html">log in</a> </p>
+
+
+    </form>
+</div>
+
+</body>
+
+</html>

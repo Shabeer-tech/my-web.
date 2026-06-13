@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: black;
+    line-height: 1.6;
+}
+
+/* Header */
+.header{
+    background-color: #000;
+    color: white;
+    padding: 15px;
+}
+
+.header b,
+.header h3{
+    color: white;
+}
+
+/* Navigation */
+a{
+    text-decoration: none;
+    color: blue;
+    margin: 10px;
+    font-weight: bold;
+}
+
+a:hover{
+    color: red;
+}
+
+/* Welcome Section */
+.al{
+    background-color: aqua;
+    padding: 20px;
+    text-align: center;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* Headings */
+h1{
+    text-align: center;
+    margin: 20px 0;
+}
+
+h2{
+    margin-top: 20px;
+    padding-left: 10px;
+}
+
+p{
+    padding: 10px;
+}
+
+/* Image */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+.login-btn{
+    background-color: rgb(181, 213, 82);
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px 8px;
+}
+
+.login-btn:hover{
+    background-color: rgb(60, 216, 136);
+}
+.logo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.humburger{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.humburger span{
+    width: 25px;
+    height: 3px;
+    background: black;
+}
+
+/* mobile */
+@media(max-width:700px){
+    .humburger{
+        display: flex;
+    }
+}
+
+/* tablet */
